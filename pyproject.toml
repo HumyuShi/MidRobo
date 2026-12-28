@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "midrobo"
+version = "0.2.0"
+description = "Minimal robot adapter SDK, canonical Unified MidRobo v4 protocol, and multi-turn EpisodeRunner for MidRobo embodied coding agents."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [
+  { name = "MidRobo Authors" }
+]
+keywords = ["robotics", "embodied-ai", "vlm", "code-as-policy", "midrobo"]
+dependencies = [
+  "numpy>=1.24",
+  "pillow>=10.0",
+]
+
+[project.optional-dependencies]
+vllm = [
+  "openai>=1.30.0",
+]
+dev = [
+  "pytest>=7.4",
+]
+
+[project.urls]
+Homepage = "https://humyushi.github.io/MidRobo/"
+Repository = "https://github.com/HumyuShi/MidRobo"
+Model = "https://huggingface.co/perkzzzz/MidRobo"
+
+[tool.setuptools.packages.find]
+include = ["midrobo*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

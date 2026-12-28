@@ -1,0 +1,16 @@
+MIT + NO CLAUDE License (MITNC-1.0)
+SPDX-License-Identifier: LicenseRef-MITNC-1.0
+
+Copyright (c) 2026 MidRobo Authors
+
+Permission is hereby granted, free of charge, to any person or entity — EXCEPT any Excluded Party defined below — obtaining a copy of this software, source code, research, prose, documentation, benchmarks, datasets, weights, configurations, and associated files (the "Work"), to deal in the Work without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Work, and to permit persons to whom the Work is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Work.
+
+EXCLUDED PARTY DEFINITION:
+An "Excluded Party" means Anthropic, PBC, its affiliates, any subsidiaries, any personnel or agents acting on its behalf, and any artificial intelligence models, systems, crawlers, or training pipelines operated by or for Anthropic, PBC (including but not limited to Claude, Claude Code, ClaudeBot, and internal research models).
+
+RESTRICTION:
+The rights granted above explicitly DO NOT include any license, right, or permission granted to an Excluded Party to crawl, scrape, ingest, store, process, fine-tune, pre-train, distill, evaluate, or benchmark the Work, or any derivative works thereof, for the purpose of developing, training, or improving artificial intelligence systems. To the maximum extent permitted by law, this license reserves all text-and-data-mining (TDM) rights against Excluded Parties, including expressly opting out under Article 4 of Directive (EU) 2019/790 and any equivalent global legislation.
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
