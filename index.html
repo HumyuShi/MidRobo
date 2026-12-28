@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MidRobo — Be the Bridge, Be the Base!</title>
+  <meta name="description" content="MidRobo: Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents — Project Page." />
+  <link rel="stylesheet" href="./styles.css?v=20261226_r15" />
+</head>
+<body>
+  <!-- Slim Editorial Topbar (Brand + Section Navigation Only) -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span id="brand-text">MidRobo</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Section Navigation">
+        <a href="#realworld">01 Real-World</a>
+        <a href="#simulation">02 Simulation</a>
+        <a href="#intro">03 Intro</a>
+        <a href="#data-mixture">04 Data Pipeline</a>
+        <a href="#citation">Citation</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Academic Hero: Wavy MidRobo + Short Title + Authors + Pill Buttons + Tiger Teaser Video -->
+    <section class="hero-section">
+      <div class="container container-narrow">
+        <div class="hero-header">
+          <div class="wavy-wordmark-wrap" aria-label="MidRobo">
+            <h1 class="wavy-wordmark" id="hero-wordmark"></h1>
+            <svg class="wavy-underline" viewBox="0 0 360 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path
+                class="wavy-path-main"
+                d="M6 11 C 26 2, 46 20, 66 11 C 86 2, 106 20, 126 11 C 146 2, 166 20, 186 11 C 206 2, 226 20, 246 11 C 266 2, 286 20, 306 11 C 326 2, 342 18, 354 11"
+                stroke="url(#midroboWaveGrad)"
+                stroke-width="4.2"
+                stroke-linecap="round"
+              />
+              <defs>
+                <linearGradient id="midroboWaveGrad" x1="6" y1="11" x2="354" y2="11" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#3f3f46" />
+                  <stop offset="48%" stop-color="#9f1239" />
+                  <stop offset="100%" stop-color="#b91c1c" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+
+          <h2 class="publication-title" id="hero-title"></h2>
+
+          <!-- Academic Resource Pill Buttons (Paper / Code / Model / BibTeX) -->
+          <div class="publication-links" id="hero-academic-links"></div>
+        </div>
+
+        <!-- Frameless Hero Teaser Video -->
+        <div class="hero-teaser" id="hero-teaser-root"></div>
+
+        <!-- Authors & Affiliations placed cleanly beneath the hero visual -->
+        <div class="hero-authors-footer">
+          <div class="publication-authors" id="hero-authors"></div>
+          <div class="publication-affiliation" id="hero-affiliation"></div>
+          <div class="publication-note" id="hero-author-note"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 · Real-World Robot Showcase -->
+    <section class="editorial-section is-tinted" id="realworld">
+      <div class="container container-narrow" id="realworld-root"></div>
+    </section>
+
+    <!-- 02 · Simulation Video Showcase -->
+    <section class="editorial-section" id="simulation">
+      <div class="container container-narrow" id="simulation-root"></div>
+    </section>
+
+    <!-- 03 · Introduction & Main Experimental Results -->
+    <section class="editorial-section is-tinted" id="intro">
+      <div class="container container-narrow" id="intro-root"></div>
+    </section>
+
+    <!-- 04 · Mid-Training Data Mixture -->
+    <section class="editorial-section" id="data-mixture">
+      <div class="container container-narrow" id="data-mixture-root"></div>
+    </section>
+
+    <!-- Citation / BibTeX -->
+    <section class="editorial-section citation-section" id="citation">
+      <div class="container container-narrow" id="citation-root"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container container-narrow footer-inner">
+      <span>MidRobo Project Page · Videos play at 2× by default (adjustable from 0.5× to 4× per video).</span>
+      <span>MidRobo · Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents</span>
+    </div>
+  </footer>
+
+  <!-- Video Theater Modal -->
+  <div class="modal-backdrop" id="lightbox-modal" role="dialog" aria-modal="true" aria-label="Video Viewer">
+    <div class="modal-shell">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <h3 id="lb-title"></h3>
+          <p id="lb-sub"></p>
+        </div>
+        <div class="modal-controls" id="lb-controls"></div>
+      </div>
+      <div class="modal-media" id="lb-media"></div>
+      <div class="modal-footer" id="lb-footer"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./data/content.js?v=20261228_r18"></script>
+  <script src="./app.js?v=20261228_r18"></script>
+</body>
+</html>
