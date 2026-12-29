@@ -1,0 +1,8 @@
+tools:
+  - class_name: pear.envs.libero_pyrua.tool.PyruaEnvironmentTool
+    config:
+      type: native
+      env_class: pear.envs.libero_pyrua_raw_rgb.env.LiberoPyruaRawRgbEnv
+      processes_per_server: 3
+      max_turns: 18
+      log_dir: ${oc.env:PEAR_LOG_DIR}

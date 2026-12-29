@@ -1,0 +1,39 @@
+# Sanitized RuaHarness configuration template for reproducing MidRobo paper benchmarks
+# (LIBERO-2000, RoboTwin-250, RoboDojo-328).
+# Default configuration for evaluating MidRobo-27B with the bundled harness/.
+
+# Local OpenAI-compatible vLLM endpoint (start via examples/serve_vllm.sh; use dummy key EMPTY)
+api: openai
+api_base: http://127.0.0.1:8000/v1
+api_key_file: ""
+model: midrobo
+reasoning_effort: ""
+max_tokens: 8192
+stream: false
+responses: false
+history_reasoning: false
+
+# Pre-built per-task skills disabled for zero-skill benchmark evaluation
+skills: false
+depth: true
+
+# Symmetric raw-Python / Markdown-fence fallback parser (enabled identically for Base and MidRobo)
+fallback_code_parser: true
+
+# Per-turn thinking control:
+#   "off"    -> Always-OFF (default for zero-shot Table 5 & downstream SFT Table 6 baseline)
+#   "hybrid" -> Dynamic-Hybrid (ON on Turn 1 and after execution/grasp/motion errors; OFF otherwise)
+#   "on"     -> Always-ON (unconditional per-turn reasoning, for Table 7 ablation)
+thinking_mode: "off"
+
+nudges: 3
+images_max: 20
+images_low: 14
+images_bytes_max: 10000000
+jpeg_quality: 90
+cell_cpu_s: 120
+cell_idle_s: 150
+cell_total_s: 1800
+
+# Local shared SAM3 perception service (harness/services/sam3_server.py)
+sam3_url: http://127.0.0.1:18300

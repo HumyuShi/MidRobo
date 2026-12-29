@@ -1,0 +1,22 @@
+# Example Multi-Env Pure-RGB Tool Config for PEAR Async RL:
+#   1) LIBERO-4 + LIBERO-90 (local CPU Mesa EGL on rollout nodes)
+#   2) Optional remote HTTP simulator pool(s) subclassing `pear.envs.remote_pyrua_raw_rgb.base.RemoteHttpPyruaEnv`
+#
+# Uncomment and point `env_class` to your own `RemoteHttpPyruaEnv` subclass when co-training
+# with external Isaac Sim / MuJoCo HTTP worker pools.
+tools:
+  - class_name: pear.envs.libero_pyrua.tool.PyruaEnvironmentTool
+    config:
+      type: native
+      env_class: pear.envs.libero_pyrua_raw_rgb.env.LiberoPyruaRawRgbEnv
+      processes_per_server: 3
+      max_turns: 18
+      log_dir: ${oc.env:PEAR_LOG_DIR}
+  # - class_name: pear.envs.libero_pyrua.tool.PyruaEnvironmentTool
+  #   config:
+  #     type: native
+  #     env_class: your_package.remote_sim_env.CustomRemoteRawRgbEnv
+  #     endpoints: ${oc.env:REMOTE_SIM_ENDPOINTS}
+  #     max_turns: ${oc.env:REMOTE_MAX_TURNS,14}
+  #     session_cap: ${oc.env:REMOTE_SESSION_CAP,8}
+  #     log_dir: ${oc.env:PEAR_LOG_DIR}

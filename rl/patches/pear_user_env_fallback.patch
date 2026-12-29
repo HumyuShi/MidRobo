@@ -1,0 +1,39 @@
+diff --git a/pear/envs/libero/env.py b/pear/envs/libero/env.py
+index e344188..ab84fc1 100644
+--- a/pear/envs/libero/env.py
++++ b/pear/envs/libero/env.py
+@@ -114,7 +114,7 @@ class LiberoEnv(StatelessEnv):
+             "GALLIUM_DRIVER": "llvmpipe",
+             "LIBGL_ALWAYS_SOFTWARE": "1",  # without it Mesa refuses to initialize the display
+             "LP_NUM_THREADS": str(cls.RENDER_THREAD_N),
+-            "XDG_RUNTIME_DIR": os.path.join(os.environ.get("TMPDIR", "/tmp"), f"xdg_{os.environ['USER']}"),
++            "XDG_RUNTIME_DIR": os.path.join(os.environ.get("TMPDIR", "/tmp"), f"xdg_{os.environ.get('USER', 'root')}"),
+             "CUDA_VISIBLE_DEVICES": "",
+         }
+ 
+diff --git a/pear/envs/libero_plus/env.py b/pear/envs/libero_plus/env.py
+index a52577c..f2a6139 100644
+--- a/pear/envs/libero_plus/env.py
++++ b/pear/envs/libero_plus/env.py
+@@ -153,7 +153,7 @@ class LiberoPlusEnv(StatelessEnv):
+             "GALLIUM_DRIVER": "llvmpipe",
+             "LIBGL_ALWAYS_SOFTWARE": "1",  # without it Mesa refuses to initialize the display
+             "LP_NUM_THREADS": str(cls.RENDER_THREAD_N),
+-            "XDG_RUNTIME_DIR": os.path.join(os.environ.get("TMPDIR", "/tmp"), f"xdg_{os.environ['USER']}"),
++            "XDG_RUNTIME_DIR": os.path.join(os.environ.get("TMPDIR", "/tmp"), f"xdg_{os.environ.get('USER', 'root')}"),
+             "CUDA_VISIBLE_DEVICES": "",
+         }
+ 
+diff --git a/pear/envs/libero_pro/env.py b/pear/envs/libero_pro/env.py
+index dbfa36a..6ed4846 100644
+--- a/pear/envs/libero_pro/env.py
++++ b/pear/envs/libero_pro/env.py
+@@ -123,7 +123,7 @@ class LiberoProEnv(StatelessEnv):
+             "GALLIUM_DRIVER": "llvmpipe",
+             "LIBGL_ALWAYS_SOFTWARE": "1",  # without it Mesa refuses to initialize the display
+             "LP_NUM_THREADS": str(cls.RENDER_THREAD_N),
+-            "XDG_RUNTIME_DIR": os.path.join(os.environ.get("TMPDIR", "/tmp"), f"xdg_{os.environ['USER']}"),
++            "XDG_RUNTIME_DIR": os.path.join(os.environ.get("TMPDIR", "/tmp"), f"xdg_{os.environ.get('USER', 'root')}"),
+             "CUDA_VISIBLE_DEVICES": "",
+         }
+ 

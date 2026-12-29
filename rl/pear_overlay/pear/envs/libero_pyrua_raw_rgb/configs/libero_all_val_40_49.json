@@ -1,0 +1,9 @@
+{
+  "env_class": "pear.envs.libero_pyrua_raw_rgb.env.LiberoPyruaRawRgbEnv",
+  "data_source": "suite",
+  "env": {
+    "suite": ["libero_spatial", "libero_object", "libero_goal", "libero_10"],
+    "task_id": "0-9",
+    "trial_id": "40-49"
+  }
+}

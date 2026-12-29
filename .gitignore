@@ -10,3 +10,12 @@ dist/
 venv/
 .DS_Store
 *.log
+
+# Harness local runtime outputs & machine-specific configs
+harness/logs/
+harness/results/
+harness/checkpoints/
+harness/.venvs/
+harness/.bench-data/
+harness/config/env.sh
+harness/config/fr3.local.json
